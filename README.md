@@ -58,6 +58,6 @@ Busco oportunidades como **Desenvolvedor Frontend Júnior**, contribuindo para a
 
 💼 **LinkedIn:** https://linkedin.com/in/gabrielsaraivadev
 
-🌐 **Portfólio:** https://gsaraivas.github.io/portfolio/
+🌐 **Portfólio:** https://gsaraivas.github.io/portifolio/
 
 ⭐ Se gostou do meu trabalho, confira os projetos fixados no meu perfil.
